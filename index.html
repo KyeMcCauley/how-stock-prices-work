@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Stock Prices Are Set</title>
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="brython.min.js"></script>
+<script src="brython_stdlib.js"></script>
+</head>
+<body onload="brython(); if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js')">
+<div id="fx"></div>
+<header><div class="brand"><span id="where">Stock Prices</span></div><span id="pill"></span><button id="menu" aria-label="Chapter menu">&#9776;</button></header>
+<div id="bar"><div id="progress"></div></div>
+<main id="scroll"><div id="banner"></div><div id="app"><p class="loading">Waking up Python...</p></div></main>
+<nav><button id="back">Back</button><button id="next">Begin</button></nav>
+<script type="text/python" src="app.py"></script>
+</body>
+</html>
